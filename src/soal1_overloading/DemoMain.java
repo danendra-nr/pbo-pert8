@@ -1,0 +1,11 @@
+package soal1_overloading;
+
+public class DemoMain {
+    public static void main(String[] args) {
+        byte a = 25;
+        Demo obj = new Demo();
+
+        obj.tampil(a);
+        obj.tampil('A');
+    }
+}
